@@ -189,6 +189,7 @@
   "https://huggingface.co/blog/reflection-beam"
  ],
  "https://simonwillison.net/atom/entries/": [
+  "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
   "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
   "https://simonwillison.net/2026/Nov/17/datasette-lite/",
   "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
@@ -230,6 +231,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.20-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.19",
   "tag:github.com,2008:Repository/658928958/v0.40.19-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.18",
