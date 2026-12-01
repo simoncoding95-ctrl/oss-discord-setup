@@ -1,5 +1,8 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "https://openai.com/business/customer-stories/netomi-2026",
+  "https://openai.com/business/customer-stories/smart-biz-it-dots",
   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
   "https://openai.com/index/searching-for-distant-planets-with-astra",
   "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -110,6 +113,8 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
   "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
   "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
@@ -139,6 +144,10 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "https://huggingface.co/blog/allenai/olmicro",
+  "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "https://huggingface.co/blog/nvidia/autofa",
   "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
   "https://huggingface.co/blog/video-trainium3",
   "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
