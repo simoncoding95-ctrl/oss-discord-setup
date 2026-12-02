@@ -1,5 +1,8 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "https://openai.com/index/expanding-our-salesforce-partnership",
+  "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
   "https://openai.com/index/openai-aws-reinvent-2026",
   "https://openai.com/index/people-must-remain-in-control-of-the-future",
   "https://openai.com/business/customer-stories/netomi-2026",
@@ -78,6 +81,7 @@
   "https://openai.com/index/a-thousand-fewer-paths-to-root"
  ],
  "https://deepmind.google/blog/rss.xml": [
+  "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
   "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
   "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -147,6 +151,9 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/allenai/molmoweb2",
+  "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "https://huggingface.co/blog/voice-code-bench",
   "https://huggingface.co/blog/allenai/dr-tulu2",
   "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
   "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -247,6 +254,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.20-rc1",
   "tag:github.com,2008:Repository/658928958/v0.40.20-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.19",
   "tag:github.com,2008:Repository/658928958/v0.40.19-rc0",
@@ -269,6 +277,7 @@
   "tag:github.com,2008:Repository/599547518/v0.33.0"
  ],
  "https://github.com/huggingface/transformers/releases.atom": [
+  "tag:github.com,2008:Repository/155220641/v5.25.1",
   "tag:github.com,2008:Repository/155220641/v5.25.0",
   "tag:github.com,2008:Repository/155220641/v5.24.1",
   "tag:github.com,2008:Repository/155220641/v5.24.0",
