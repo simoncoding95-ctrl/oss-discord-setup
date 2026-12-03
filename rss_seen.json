@@ -1,5 +1,12 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/business/customer-stories/leave-a-nest",
+  "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "https://openai.com/business/customer-stories/momentic",
+  "https://openai.com/business/customer-stories/godaddy",
+  "https://openai.com/business/customer-stories/intuit",
+  "https://openai.com/index/how-we-measure-alignment",
+  "https://openai.com/business/customer-stories/pillsbury",
   "https://openai.com/index/the-demand-for-frontier-intelligence",
   "https://openai.com/index/expanding-our-salesforce-partnership",
   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -120,6 +127,8 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
   "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
   "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -151,6 +160,9 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "https://huggingface.co/blog/agent-evals-on-the-hub",
+  "https://huggingface.co/blog/allenai/molmo3",
   "https://huggingface.co/blog/allenai/molmoweb2",
   "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
   "https://huggingface.co/blog/voice-code-bench",
@@ -254,6 +266,8 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.20-rc3",
+  "tag:github.com,2008:Repository/658928958/v0.40.20",
   "tag:github.com,2008:Repository/658928958/v0.40.20-rc1",
   "tag:github.com,2008:Repository/658928958/v0.40.20-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.19",
