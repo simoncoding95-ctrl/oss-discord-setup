@@ -127,6 +127,7 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
@@ -160,6 +161,7 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/qwen4",
   "https://huggingface.co/blog/qvac/visionpsy2-blog",
   "https://huggingface.co/blog/agent-evals-on-the-hub",
   "https://huggingface.co/blog/allenai/molmo3",
@@ -266,6 +268,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.21",
   "tag:github.com,2008:Repository/658928958/v0.40.20-rc3",
   "tag:github.com,2008:Repository/658928958/v0.40.20",
   "tag:github.com,2008:Repository/658928958/v0.40.20-rc1",
@@ -291,6 +294,7 @@
   "tag:github.com,2008:Repository/599547518/v0.33.0"
  ],
  "https://github.com/huggingface/transformers/releases.atom": [
+  "tag:github.com,2008:Repository/155220641/v5.26.0",
   "tag:github.com,2008:Repository/155220641/v5.25.1",
   "tag:github.com,2008:Repository/155220641/v5.25.0",
   "tag:github.com,2008:Repository/155220641/v5.24.1",
