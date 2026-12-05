@@ -1,5 +1,6 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/joint-statement-recent-advances-cryptography",
   "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
   "https://openai.com/index/expanding-ai-access-california-government",
   "https://openai.com/business/customer-stories/leave-a-nest",
@@ -271,6 +272,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.22-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.21",
   "tag:github.com,2008:Repository/658928958/v0.40.20-rc3",
   "tag:github.com,2008:Repository/658928958/v0.40.20",
