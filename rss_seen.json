@@ -130,6 +130,7 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
   "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
   "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
@@ -230,6 +231,7 @@
   "https://huggingface.co/blog/reflection-beam"
  ],
  "https://simonwillison.net/atom/entries/": [
+  "https://simonwillison.net/2026/Dec/7/transcribe-2/",
   "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
   "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
@@ -295,11 +297,13 @@
   "tag:github.com,2008:Repository/658928958/v0.40.13"
  ],
  "https://github.com/vllm-project/vllm/releases.atom": [
+  "tag:github.com,2008:Repository/599547518/v0.35.0",
   "tag:github.com,2008:Repository/599547518/v0.34.0",
   "tag:github.com,2008:Repository/599547518/v0.33.0rc3",
   "tag:github.com,2008:Repository/599547518/v0.33.0"
  ],
  "https://github.com/huggingface/transformers/releases.atom": [
+  "tag:github.com,2008:Repository/155220641/v5.27.0",
   "tag:github.com,2008:Repository/155220641/v5.26.0",
   "tag:github.com,2008:Repository/155220641/v5.25.1",
   "tag:github.com,2008:Repository/155220641/v5.25.0",
