@@ -1,5 +1,6 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/vulnerability-response-with-ai",
   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
   "https://openai.com/index/millennium-expands-openai-access",
   "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -170,6 +171,7 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/allenai/specter3",
   "https://huggingface.co/blog/ssh-post-quantum",
   "https://huggingface.co/blog/harness-adapters-for-all",
   "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -237,6 +239,7 @@
   "https://huggingface.co/blog/reflection-beam"
  ],
  "https://simonwillison.net/atom/entries/": [
+  "https://simonwillison.net/2026/Dec/9/dbshare-town/",
   "https://simonwillison.net/2026/Dec/7/transcribe-2/",
   "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
