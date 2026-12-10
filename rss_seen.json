@@ -137,6 +137,7 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -175,6 +176,7 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/qvac/transcribepsy2",
   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
   "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
   "https://huggingface.co/blog/recall-eval",
