@@ -1,5 +1,9 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/investing-in-san-francisco-housing",
+  "https://openai.com/index/honoring-human-rights-defenders",
+  "https://openai.com/policies/au-privacy-information",
+  "https://openai.com/index/reconstructing-molecular-structures-with-ai",
   "https://openai.com/index/violence-interventions-in-chatgpt",
   "https://openai.com/index/mazda-openai-automotive-design-astra",
   "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -97,6 +101,8 @@
   "https://openai.com/index/a-thousand-fewer-paths-to-root"
  ],
  "https://deepmind.google/blog/rss.xml": [
+  "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
   "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
   "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -137,6 +143,10 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
@@ -176,6 +186,10 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/evaleval-eu-ai-office",
+  "https://huggingface.co/blog/phonon-15-languages",
+  "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "https://huggingface.co/blog/allenai/google-cloud-neurips",
   "https://huggingface.co/blog/qvac/transcribepsy2",
   "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
   "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
@@ -293,6 +307,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.22",
   "tag:github.com,2008:Repository/658928958/v0.40.22-rc1",
   "tag:github.com,2008:Repository/658928958/v0.40.22-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.21",
