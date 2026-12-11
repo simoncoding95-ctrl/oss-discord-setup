@@ -1,5 +1,7 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/introducing-gpt-6-3-astra",
+  "https://openai.com/business/customer-stories/mozilla-firefox-security",
   "https://openai.com/index/investing-in-san-francisco-housing",
   "https://openai.com/index/honoring-human-rights-defenders",
   "https://openai.com/policies/au-privacy-information",
@@ -101,6 +103,7 @@
   "https://openai.com/index/a-thousand-fewer-paths-to-root"
  ],
  "https://deepmind.google/blog/rss.xml": [
+  "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
   "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
   "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
   "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -186,6 +189,8 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/hf-s3ream",
+  "https://huggingface.co/blog/training-swarms-part-2",
   "https://huggingface.co/blog/evaleval-eu-ai-office",
   "https://huggingface.co/blog/phonon-15-languages",
   "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -337,6 +342,7 @@
   "tag:github.com,2008:Repository/599547518/v0.33.0"
  ],
  "https://github.com/huggingface/transformers/releases.atom": [
+  "tag:github.com,2008:Repository/155220641/v5.27.1",
   "tag:github.com,2008:Repository/155220641/v5.27.0",
   "tag:github.com,2008:Repository/155220641/v5.26.0",
   "tag:github.com,2008:Repository/155220641/v5.25.1",
