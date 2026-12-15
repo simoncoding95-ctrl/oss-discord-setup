@@ -1,5 +1,12 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/business/customer-stories/mixi-codex",
+  "https://openai.com/index/norad-tracks-santa-2026",
+  "https://openai.com/index/is-insurance-the-answer",
+  "https://openai.com/index/meet-skydive",
+  "https://openai.com/index/preserving-human-understanding",
+  "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
   "https://openai.com/index/introducing-gpt-6-3-astra",
   "https://openai.com/business/customer-stories/mozilla-firefox-security",
   "https://openai.com/index/investing-in-san-francisco-housing",
@@ -189,6 +196,7 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/ibm-research/programmatic-inference",
   "https://huggingface.co/blog/hf-s3ream",
   "https://huggingface.co/blog/training-swarms-part-2",
   "https://huggingface.co/blog/evaleval-eu-ai-office",
@@ -314,6 +322,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.23-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.22",
   "tag:github.com,2008:Repository/658928958/v0.40.22-rc1",
   "tag:github.com,2008:Repository/658928958/v0.40.22-rc0",
