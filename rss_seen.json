@@ -1,5 +1,6 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
   "https://openai.com/business/customer-stories/meesho-code-review-codex",
   "https://openai.com/index/enterprise-ai-in-2027",
   "https://openai.com/index/dynamic-weird-machine-programming",
@@ -207,6 +208,7 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/tokenizers-v1-release",
   "https://huggingface.co/blog/ibm-research/rad-tfm",
   "https://huggingface.co/blog/phonon-small",
   "https://huggingface.co/blog/diffusersjs",
@@ -338,6 +340,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.23-rc2",
   "tag:github.com,2008:Repository/658928958/v0.40.23-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.22",
   "tag:github.com,2008:Repository/658928958/v0.40.22-rc1",
@@ -363,6 +366,7 @@
   "tag:github.com,2008:Repository/658928958/v0.40.13"
  ],
  "https://github.com/vllm-project/vllm/releases.atom": [
+  "tag:github.com,2008:Repository/599547518/proto-v0.7.0",
   "tag:github.com,2008:Repository/599547518/v0.35.0",
   "tag:github.com,2008:Repository/599547518/v0.34.0",
   "tag:github.com,2008:Repository/599547518/v0.33.0rc3",
