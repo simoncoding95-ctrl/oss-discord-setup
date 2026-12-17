@@ -1,5 +1,6 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/global-post-election-report",
   "https://openai.com/business/customer-stories/perfectted",
   "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
   "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -165,6 +166,9 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
   "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
@@ -213,6 +217,9 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "https://huggingface.co/blog/smolswarm",
+  "https://huggingface.co/blog/mapping-evaluation-ecosystem",
   "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
   "https://huggingface.co/blog/tokenizers-v1-release",
   "https://huggingface.co/blog/ibm-research/rad-tfm",
