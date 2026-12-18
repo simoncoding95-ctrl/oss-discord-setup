@@ -1,5 +1,8 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/human-oversight-of-ai-research",
+  "https://openai.com/business/customer-stories/qodo",
+  "https://openai.com/index/faster-inference-with-etched",
   "https://openai.com/index/introducing-gpt-live-1-2",
   "https://openai.com/index/how-we-built-intelligent-ui",
   "https://openai.com/index/market-beyond-your-means",
@@ -170,6 +173,7 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
   "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
