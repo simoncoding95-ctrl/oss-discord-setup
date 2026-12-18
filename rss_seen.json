@@ -217,6 +217,7 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
   "https://huggingface.co/blog/allenai/molmo3-vllm",
   "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
@@ -355,6 +356,8 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.24-rc2",
+  "tag:github.com,2008:Repository/658928958/v0.40.24",
   "tag:github.com,2008:Repository/658928958/v0.40.24-rc0",
   "tag:github.com,2008:Repository/658928958/v0.40.23",
   "tag:github.com,2008:Repository/658928958/v0.40.23-rc4",
