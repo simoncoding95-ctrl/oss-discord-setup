@@ -1,5 +1,6 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/introducing-gpt-6-2-cyber",
   "https://openai.com/index/voyager",
   "https://openai.com/index/gpt-ada-physics",
   "https://openai.com/index/next-generation-game-development",
@@ -177,6 +178,7 @@
   "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/"
  ],
  "https://blog.google/technology/ai/rss/": [
+  "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
   "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -229,6 +231,8 @@
   "https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/"
  ],
  "https://huggingface.co/blog/feed.xml": [
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
   "https://huggingface.co/blog/qwen4-harness-adapters",
   "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
   "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
