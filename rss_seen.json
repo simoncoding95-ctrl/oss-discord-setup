@@ -1,5 +1,6 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
   "https://openai.com/index/introducing-gpt-6-2-cyber",
   "https://openai.com/index/voyager",
   "https://openai.com/index/gpt-ada-physics",
@@ -326,6 +327,7 @@
   "https://huggingface.co/blog/reflection-beam"
  ],
  "https://simonwillison.net/atom/entries/": [
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/",
   "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
   "https://simonwillison.net/2026/Dec/9/dbshare-town/",
   "https://simonwillison.net/2026/Dec/7/transcribe-2/",
@@ -350,6 +352,8 @@
   "https://simonwillison.net/2026/Sep/12/astra-running-routes/"
  ],
  "https://magazine.sebastianraschka.com/feed": [
+  "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+  "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
   "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
   "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
   "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
