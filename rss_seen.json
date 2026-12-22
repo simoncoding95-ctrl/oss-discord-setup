@@ -1,5 +1,6 @@
 {
  "https://openai.com/news/rss.xml": [
+  "https://openai.com/index/opening-an-openai-office-in-canada",
   "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
   "https://openai.com/index/introducing-gpt-6-2-cyber",
   "https://openai.com/index/voyager",
@@ -130,6 +131,7 @@
   "https://openai.com/index/a-thousand-fewer-paths-to-root"
  ],
  "https://deepmind.google/blog/rss.xml": [
+  "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
   "https://deepmind.google/blog/introducing-gemini-helium/",
   "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
   "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
