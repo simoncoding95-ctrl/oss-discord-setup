@@ -384,6 +384,7 @@
   "https://magazine.sebastianraschka.com/p/llm-evaluation-4-approaches"
  ],
  "https://github.com/ollama/ollama/releases.atom": [
+  "tag:github.com,2008:Repository/658928958/v0.40.26",
   "tag:github.com,2008:Repository/658928958/v0.40.26-rc1",
   "tag:github.com,2008:Repository/658928958/v0.40.25",
   "tag:github.com,2008:Repository/658928958/v0.40.25-rc0",
@@ -418,6 +419,7 @@
   "tag:github.com,2008:Repository/658928958/v0.40.13"
  ],
  "https://github.com/vllm-project/vllm/releases.atom": [
+  "tag:github.com,2008:Repository/599547518/v0.36.0",
   "tag:github.com,2008:Repository/599547518/proto-v0.7.0",
   "tag:github.com,2008:Repository/599547518/v0.35.0",
   "tag:github.com,2008:Repository/599547518/v0.34.0",
